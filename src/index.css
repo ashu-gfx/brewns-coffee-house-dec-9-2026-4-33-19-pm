@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Anton', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    --font-serif-italic: 'Playfair Display', Georgia, serif;
+    --font-mono-tech: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    --font-script: 'Caveat', cursive;
+  }
+
+  html {
+    scroll-behavior: auto;
+    background-color: #0e0704;
+    color: #f5f2ed;
+  }
+
+  body {
+    font-family: var(--font-mono-tech);
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+  line-height: 0.92;
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif-italic);
+  font-style: italic;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono-tech);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+/* Dark espresso radial backdrop matching hero & philosophy sections */
+.bg-espresso-radial {
+  background:
+    radial-gradient(62% 58% at 62% 52%, rgba(88, 49, 27, 0.72) 0%, rgba(44, 24, 13, 0.55) 42%, rgba(14, 7, 4, 0.98) 100%),
+    #0e0704;
+}
+
+.bg-philosophy-radial {
+  background:
+    radial-gradient(58% 54% at 62% 52%, rgba(92, 52, 29, 0.65) 0%, rgba(42, 22, 12, 0.45) 45%, rgba(12, 6, 3, 1) 100%),
+    #0c0603;
+}
+
+/* Receipt paper serrated bottom edge */
+.receipt-serrated {
+  background-image:
+    linear-gradient(135deg, #f4f2ec 50%, transparent 50%),
+    linear-gradient(225deg, #f4f2ec 50%, transparent 50%);
+  background-position: top left, top left;
+  background-size: 10px 10px;
+  background-repeat: repeat-x;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e0704;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #462b1c;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

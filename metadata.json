@@ -1,0 +1,6 @@
+{
+  "name": "brewns Coffee House",
+  "description": "Specialty coffee house in San Francisco. Carefully sourced beans and thoughtfully brewed to bring out the best in every cup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
