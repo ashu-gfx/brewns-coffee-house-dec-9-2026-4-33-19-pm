@@ -61,7 +61,7 @@ export const Hero3DCanvas: React.FC<Hero3DCanvasProps> = ({
 
     const cupGroup = createBrewnsCup('250 ML');
     cupGroup.position.set(-0.78, 0.02, 0.85);
-    cupGroup.rotation.set(0.04, 0.28, -0.04);
+    cupGroup.rotation.set(0.04, -1.50, -0.04);
     cupGroup.scale.setScalar(0.95);
     stageGroup.add(cupGroup);
 
